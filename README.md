@@ -40,3 +40,7 @@ superstore-visual-storytelling/
 ├── Superstore_Visual_Report.pdf
 └── README.md
 ```
+
+
+<img width="1063" height="530" alt="image" src="https://github.com/user-attachments/assets/2623e13f-b862-45f4-8be7-1ec85b9ba0bc" />
+
